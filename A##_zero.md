@@ -1,3 +1,3 @@
 ```
-A##_zero(N *vec);
+void A##_zero(N *vec);
 ```
