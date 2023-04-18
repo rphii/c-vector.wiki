@@ -1,3 +1,4 @@
-[[Home|**Wiki**]]
+- [**Wiki**](Home)
 
-[[Functions|**Functions**]]
+- [**Functions**](Functions)
+  - [A_zero](#A_zero)
