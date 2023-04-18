@@ -4,5 +4,5 @@ The goal is to describe the various functions available.
 
 # Functions by mode
 - [[Identical]]
-- [[By Val]]
-- [[By Ref]]
+- [`BY_VAL`](ByValue)
+- [`BY_REF`](ByReference)
