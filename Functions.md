@@ -16,7 +16,6 @@ VEC_IMPLEMENT(A, A, size_t, BY_REF, 0);
 # A_free
 # A_reserved
 # A_shrink
-# A_realign (TODO: merge with shrink)
 
 # V_set_at
 # V_insert_at
